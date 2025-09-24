@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Library Management System",
+            "request": "launch",
+            "mainClass": "com.library.Main",
+            "projectName": "design-patterns-exercise",
+            "env": {
+                "JAVA_HOME": "C:\\openjdk\\jdk-21.0.2"
+            },
+            "console": "integratedTerminal"
+        }
+    ]
+}

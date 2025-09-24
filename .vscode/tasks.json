@@ -1,0 +1,32 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Library Management System",
+			"type": "shell",
+			"command": "./mvn-java21.sh",
+			"args": ["clean", "compile"],
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Library Management System",
+			"type": "shell",
+			"command": "./mvn-java21.sh",
+			"args": ["exec:java"],
+			"group": "build",
+			"problemMatcher": [],
+			"dependsOn": "Build Library Management System"
+		},
+		{
+			"label": "Clean Project",
+			"type": "shell",
+			"command": "./mvn-java21.sh",
+			"args": ["clean"],
+			"group": "build",
+			"problemMatcher": []
+		}
+	]
+}
